@@ -70,34 +70,34 @@ const getHeader = () => {
           <div class="flex justify-between items-center mb-10 lg:hidden">
             <a href="./index.html">
               <span class="text-lg text-blue-600">خانه</span>
-              <span class="text-lg dark:text-white">تکنولوژی</span>
+              <span class="text-lg text-black dark:text-white">تکنولوژی</span>
             </a>
-            <i id="close" class="fa-solid fa-xmark text-2xl cursor-pointer"></i>
+            <i id="close" class="fa-solid fa-xmark text-2xl cursor-pointer text-black dark:text-white"></i>
           </div>
           <ul
             class="flex flex-col items-start gap-6 lg:flex-row lg:items-center"
           >
             <li>
-              <a href="./index.html">
+              <a href="./index.html" class="text-black dark:text-white">
                 <i class="fa-solid fa-house lg:hidden!"></i>
                 صفحه اصلی</a
               >
             </li>
             <li>
-              <a href="#">
+              <a href="#" class="text-black dark:text-white">
                 <i class="fa-solid fa-basket-shopping lg:hidden!"></i>
                 فروشگاه</a
               >
             </li>
             <li>
-              <a href="#">
+              <a href="#" class="text-black dark:text-white">
                 <i class="fa-solid fa-blog lg:hidden!"></i>
                 وبلاگ</a
               >
             </li>
           </ul>
 
-          <a href="#" class="text-white inline-block pt-10 lg:p-0 flex items-center gap-2 text-lg">
+          <a href="#" class=" inline-flex text-black dark:text-white pt-10 lg:p-0  items-center gap-2 text-lg">
           <i class="fa-regular fa-user"></i>
           ورود / ثبت نام</a>
 
