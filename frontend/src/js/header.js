@@ -10,16 +10,16 @@ const getHeader = () => {
           class="border border-gray-400 rounded-full p-2 cursor-pointer lg:border-0"
         >
           <label
-            class="relative w-full bg-gray-300 py-3 px-4 rounded-full dark:bg-[#1F2937] hidden lg:block"
+            class="relative w-100 bg-gray-300 py-3 px-4 rounded-full dark:bg-[#1F2937] hidden lg:block"
           >
             <input
               type="search"
               placeholder="جستجو در خانه تکنولوژی"
-              class="focus:outline-0 text-black dark:text-white"
+              class="w-full focus:outline-0 text-black dark:text-white"
             />
             <button
               type="button"
-              class="absolute left-1 top-1/2 -translate-y-1/2 cursor-pointer text-black dark:text-white bg-blue-600 py-2 px-4 rounded-full"
+              class="absolute left-1 top-1/2 -translate-y-1/2 cursor-pointer  text-white bg-blue-600 py-2 px-4 rounded-full"
             >
               <i class="fa-solid fa-magnifying-glass"></i>
             </button>
@@ -36,19 +36,26 @@ const getHeader = () => {
           </a>
           <p class="hidden lg:block text-gray-700 dark:text-gray-400">خرید ابزار های موبایل</p>
         </div>
+
         <div
-          class="border border-gray-400 rounded-full p-2 cursor-pointer"
-          id="theme-toggle"
+          class="flex flex-row-reverse gap-5"
+          
         >
+          <div id="theme-toggle" class="border border-gray-400 rounded-full p-2 cursor-pointer">
           <i class="fa-regular fa-moon text-black text-2xl dark:text-white"></i>
+          </div>
+           <a href="#" class="border border-gray-400 py-2! px-4! rounded-full p-2 cursor-pointer hidden lg:inline-flex text-black  dark:text-white  lg:p-0  items-center gap-2 text-lg">
+          <i class="fa-regular fa-user"></i>
+          ورود / ثبت نام</a>
         </div>
+
       </section>
 
       <section
         class="flex justify-between px-3 lg:max-w-[90%] lg:mx-auto lg:bg-[#111827] lg:dark:bg-[#1F2937] rounded-full py-8 lg:px-14"
       >
         <label
-          class="relative block w-full bg-gray-300 py-3 px-4 rounded-full dark:bg-[#1F2937] lg:hidden"
+          class="relative block  w-full bg-gray-300 py-3 px-4 rounded-full dark:bg-[#1F2937] lg:hidden"
         >
           <input
             type="search"
@@ -78,28 +85,32 @@ const getHeader = () => {
             class="flex flex-col items-start gap-6 lg:flex-row lg:items-center"
           >
             <li>
-              <a href="./index.html" class="text-black dark:text-white">
+              <a href="./index.html" class="text-black dark:text-white lg:text-white">
                 <i class="fa-solid fa-house lg:hidden!"></i>
                 صفحه اصلی</a
               >
             </li>
             <li>
-              <a href="#" class="text-black dark:text-white">
+              <a href="#" class="text-black dark:text-white lg:text-white">
                 <i class="fa-solid fa-basket-shopping lg:hidden!"></i>
                 فروشگاه</a
               >
             </li>
             <li>
-              <a href="#" class="text-black dark:text-white">
+              <a href="#" class="text-black dark:text-white lg:text-white">
                 <i class="fa-solid fa-blog lg:hidden!"></i>
                 وبلاگ</a
               >
             </li>
           </ul>
 
-          <a href="#" class=" inline-flex text-black dark:text-white pt-10 lg:p-0  items-center gap-2 text-lg">
+          <a href="#" class=" inline-flex lg:hidden text-black lg:text-white dark:text-white pt-10 lg:p-0  items-center gap-2 text-lg">
           <i class="fa-regular fa-user"></i>
           ورود / ثبت نام</a>
+          <!-- Addres  -->
+         <a href="#" class=" lg:inline-flex hidden text-black lg:text-white dark:text-white pt-10 lg:p-0  items-center gap-2 text-lg">
+          <i class="fa-solid fa-location-dot"></i>
+           آدرس خود را انتخاب کنید</a>
 
         </nav>
 
