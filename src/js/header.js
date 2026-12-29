@@ -4,7 +4,7 @@ const header = document.getElementById("header");
 const getHeader = () => {
   header.innerHTML = `
   <section
-        class="flex justify-between items-center dark:bg-[#1F2937] lg:dark:bg-transparent lg:max-w-[90%] lg:mx-auto py-3 px-4"
+        class="flex justify-between items-center dark:bg-[#1F2937] lg:dark:bg-transparent lg:max-w-[80%] lg:mx-auto py-3 px-4"
       >
         <div
           class="border border-gray-400 rounded-full p-2 cursor-pointer lg:border-0"
@@ -60,7 +60,7 @@ const getHeader = () => {
       </section>
 
       <section
-        class="flex justify-between px-3 lg:max-w-[90%] lg:mx-auto lg:bg-[#111827] lg:dark:bg-[#1F2937] rounded-full py-8 lg:px-14"
+        class="flex justify-between px-3 lg:max-w-[80%] lg:mx-auto lg:bg-[#111827] lg:dark:bg-[#1F2937] rounded-full pt-8 lg:py-8 lg:px-14"
       >
         <label
           class="relative block  w-full bg-gray-300 py-3 px-4 rounded-full dark:bg-[#1F2937] lg:hidden"
@@ -199,7 +199,8 @@ document.addEventListener("click", (e) => {
   }
 });
 
-cartBtn.addEventListener("click", () => {
+cartBtn.addEventListener("click", (e) => {
+  e.preventDefault();
   openCart.classList.remove("-translate-x-full", "opacity-0");
   openCart.classList.add("-translate-x-0", "opacity-100");
 });
@@ -208,3 +209,5 @@ closeCart.addEventListener("click", () => {
   openCart.classList.add("-translate-x-full", "opacity-0");
   openCart.classList.remove("-translate-x-0", "opacity-100");
 });
+
+fetch("http://localhost:1337/api/home-pages?populate[title][populate]=*");

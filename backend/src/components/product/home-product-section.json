@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_product_home_product_sections",
+  "info": {
+    "displayName": "home.product-section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "products": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product"
+    },
+    "displayType": {
+      "type": "enumeration",
+      "enum": [
+        "- carousel",
+        "grid"
+      ]
+    },
+    "showAllButton": {
+      "type": "boolean"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "sortOrder": {
+      "type": "integer"
+    },
+    "productSource": {
+      "type": "enumeration",
+      "enum": [
+        "manual",
+        "latest",
+        "popular",
+        "bestSelling"
+      ]
+    }
+  },
+  "config": {}
+}

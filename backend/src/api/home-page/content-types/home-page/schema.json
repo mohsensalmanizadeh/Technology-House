@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "component",
+      "component": "home.hero-slide",
+      "repeatable": false
+    },
+    "category": {
+      "type": "component",
+      "component": "category.category-section",
+      "repeatable": false
+    },
+    "product": {
+      "type": "component",
+      "component": "product.home-product-section",
+      "repeatable": false
+    },
+    "HomePage": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product.product",
+      "inversedBy": "home_page"
+    },
+    "promoBanner": {
+      "type": "component",
+      "component": "banner.home-promo-banner",
+      "repeatable": false
+    },
+    "productSource": {
+      "type": "component",
+      "component": "product.mhswlat-pr-frwsh",
+      "repeatable": false
+    },
+    "brand": {
+      "type": "component",
+      "component": "brand.brand",
+      "repeatable": false
+    },
+    "homeArticle": {
+      "type": "component",
+      "component": "article.home-article-section",
+      "repeatable": false
+    }
+  }
+}

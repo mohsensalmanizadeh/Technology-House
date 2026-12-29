@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_banner_home_promo_banners",
+  "info": {
+    "displayName": "home.promo-banner"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "position": {
+      "type": "enumeration",
+      "enum": [
+        "morning"
+      ]
+    },
+    "isActive": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

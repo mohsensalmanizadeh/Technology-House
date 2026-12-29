@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_brand_brands",
+  "info": {
+    "displayName": "brand"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "brands": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::dhqshd.dhqshd"
+    }
+  },
+  "config": {}
+}

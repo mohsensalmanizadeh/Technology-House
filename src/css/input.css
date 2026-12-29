@@ -29,3 +29,31 @@
     font-weight: 500;
   }
 }
+
+.slider-navigation {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 20;
+  display: flex;
+  gap: 8px;
+}
+
+.slider-navigation .swiper-button-prev,
+.slider-navigation .swiper-button-next {
+  position: static !important;
+  margin: 0 !important;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50%;
+  background-color: #111827;
+  color: #e5e7eb !important;
+  font-size: 18px !important;
+}
+
+.slider-navigation .swiper-button-prev::after,
+.slider-navigation .swiper-button-next::after {
+  font-size: 18px !important;
+  font-weight: bold;
+  color: #e5e7eb;
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_category_category_sections",
+  "info": {
+    "displayName": "category-section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "showAllButton": {
+      "type": "boolean"
+    },
+    "categories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::category.category"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_product_mhswlat_pr_frwsh",
+  "info": {
+    "displayName": "محصولات پر فروش"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}
