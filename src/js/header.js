@@ -44,9 +44,17 @@ const getHeader = () => {
           <div id="theme-toggle" class="border border-gray-400 rounded-full p-2 cursor-pointer">
           <i class="fa-regular fa-moon text-black text-2xl dark:text-white"></i>
           </div>
+
+          <!-- cart  -->
+          <a href="#" id="cart-button" class="border border-gray-400 py-2! px-3! rounded-full p-2 cursor-pointer inline-flex text-black  dark:text-white  lg:p-0  items-center gap-2 text-lg">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+
+          <!-- login  -->
            <a href="#" class="border border-gray-400 py-2! px-4! rounded-full p-2 cursor-pointer hidden lg:inline-flex text-black  dark:text-white  lg:p-0  items-center gap-2 text-lg">
           <i class="fa-regular fa-user"></i>
-          ورود / ثبت نام</a>
+          ورود / ثبت نام
+            </a>
         </div>
 
       </section>
@@ -116,6 +124,18 @@ const getHeader = () => {
 
 
       </section>
+
+      <!-- cart  -->
+      <section id="open-cart" class="fixed left-0 top-0 w-80 bg-white dark:bg-[#1F2937] h-screen p-4 -translate-x-full opacity-0 duration-300 ease-out">
+        <div id="close-cart" class="flex justify-between items-center mb-10 ">
+        <i  class="fa-solid fa-xmark text-2xl cursor-pointer text-black dark:text-white"></i>
+          </div>
+
+          <div class="dark:text-white">
+          <p>هیچ محصولی در سبد خرید وجود ندارد.</p>
+          </div>
+          <div id="product-cart"></div>
+      </section>
   `;
 };
 
@@ -127,6 +147,9 @@ const firstElement = themeToggleBtn.firstElementChild;
 const menu = document.getElementById("menu");
 const closeMenu = document.getElementById("close");
 const navBar = document.getElementById("navigation");
+const cartBtn = document.getElementById("cart-button");
+const openCart = document.getElementById("open-cart");
+const closeCart = document.getElementById("close-cart");
 
 // dark & light mode
 themeToggleBtn.addEventListener("click", () => {
@@ -174,4 +197,14 @@ document.addEventListener("click", (e) => {
     navBar.classList.add("translate-x-100", "opacity-0");
     navBar.classList.remove("translate-x-0", "opacity-100");
   }
+});
+
+cartBtn.addEventListener("click", () => {
+  openCart.classList.remove("-translate-x-full", "opacity-0");
+  openCart.classList.add("-translate-x-0", "opacity-100");
+});
+
+closeCart.addEventListener("click", () => {
+  openCart.classList.add("-translate-x-full", "opacity-0");
+  openCart.classList.remove("-translate-x-0", "opacity-100");
 });
