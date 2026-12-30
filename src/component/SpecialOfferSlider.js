@@ -61,7 +61,7 @@ const sliderOffer = (sliders) => {
                 /></a>
                 <a href="./shop.html">
                   <h2 class="text-black dark:text-white text-right mt-4">
-                    ${name}
+                    ${shortenTitle(name)}
                   </h2></a
                 >
 
@@ -78,6 +78,12 @@ const sliderOffer = (sliders) => {
     .join("");
 
   container.innerHTML += sliderOffer;
+};
+
+const shortenTitle = (name) => {
+  const splitedTitle = name.split(" ");
+
+  return splitedTitle.slice(0, 7).join(" ") + "...";
 };
 
 getSpecialOfferSlider();
