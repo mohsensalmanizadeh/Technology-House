@@ -4,7 +4,7 @@ const header = document.getElementById("header");
 const getHeader = () => {
   header.innerHTML = `
   <section
-        class="flex justify-between items-center dark:bg-[#1F2937] lg:dark:bg-transparent lg:max-w-[80%] lg:mx-auto py-3 px-4"
+        class="flex justify-between items-center dark:bg-[#1F2937] lg:dark:bg-transparent lg:max-w-[90%] lg:mx-auto py-3 px-4"
       >
         <div
           class="border border-gray-400 rounded-full p-2 cursor-pointer lg:border-0"
@@ -60,7 +60,7 @@ const getHeader = () => {
       </section>
 
       <section
-        class="flex justify-between px-3 lg:max-w-[80%] lg:mx-auto lg:bg-[#111827] lg:dark:bg-[#1F2937] rounded-full pt-8 lg:py-8 lg:px-14"
+        class="flex justify-between px-3 lg:max-w-[90%] lg:mx-auto lg:bg-[#111827] lg:dark:bg-[#1F2937] rounded-full pt-8 lg:py-8 lg:px-14"
       >
         <label
           class="relative block  w-full bg-gray-300 py-3 px-4 rounded-full dark:bg-[#1F2937] lg:hidden"
@@ -80,7 +80,7 @@ const getHeader = () => {
 
         <nav
           id="navigation"
-          class="absolute top-0 right-0 lg:flex lg:justify-between lg:w-full p-5 bg-white h-screen w-60 text-white dark:text-white lg:dark:text-white dark:bg-[#1F2937] translate-x-100 opacity-0 transition-all duration-300 ease-in lg:translate-0 lg:opacity-100 lg:static lg:bg-transparent lg:h-auto lg:p-0"
+          class="absolute top-0 right-0 z-50 lg:flex lg:justify-between lg:w-full p-5 bg-white h-screen w-60 text-white dark:text-white lg:dark:text-white dark:bg-[#1F2937] translate-x-100 opacity-0 transition-all duration-300 ease-in lg:translate-0 lg:opacity-100 lg:static lg:bg-transparent lg:h-auto lg:p-0"
         >
           <div class="flex justify-between items-center mb-10 lg:hidden">
             <a href="./index.html">
@@ -99,13 +99,13 @@ const getHeader = () => {
               >
             </li>
             <li>
-              <a href="#" class="text-black dark:text-white lg:text-white">
+              <a href="./shop.html" class="text-black dark:text-white lg:text-white">
                 <i class="fa-solid fa-basket-shopping lg:hidden!"></i>
                 فروشگاه</a
               >
             </li>
             <li>
-              <a href="#" class="text-black dark:text-white lg:text-white">
+              <a href="./blog.html" class="text-black dark:text-white lg:text-white">
                 <i class="fa-solid fa-blog lg:hidden!"></i>
                 وبلاگ</a
               >
@@ -126,7 +126,7 @@ const getHeader = () => {
       </section>
 
       <!-- cart  -->
-      <section id="open-cart" class="fixed left-0 top-0 w-80 bg-white dark:bg-[#1F2937] h-screen p-4 -translate-x-full opacity-0 duration-300 ease-out">
+      <section id="open-cart" class="fixed left-0 top-0 w-80 z-50 bg-white dark:bg-[#1F2937] h-screen p-4 -translate-x-full opacity-0 duration-300 ease-out">
         <div id="close-cart" class="flex justify-between items-center mb-10 ">
         <i  class="fa-solid fa-xmark text-2xl cursor-pointer text-black dark:text-white"></i>
           </div>

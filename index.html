@@ -22,11 +22,46 @@
     <title>Home</title>
   </head>
   <body class="dark:bg-[#111827]">
+    <!-- Header -->
     <header id="header" class="relative"></header>
 
-    <main class="max-w-[90%] mx-auto lg:max-w-[80%] mt-10">
+    <main class="max-w-[90%] mx-auto lg:max-w-[90%] mt-10">
+      <!-- Error Message -->
       <p class="error-message"></p>
+
+      <!-- Slider Swiper -->
       <section id="swiper-sliders"></section>
+
+      <!--  category Product  -->
+
+      <section class="mt-20">
+        <div
+          class="flex flex-col gap-5 items-center justify-between lg:flex-row"
+        >
+          <div class="flex items-center gap-5">
+            <div
+              class="bg-white text-black p-3 rounded-2xl shadow-2xl shadow-gray-900 dark:bg-[#1F2937] dark:text-white hidden lg:block"
+            >
+              <i class="fa-solid fa-table-cells-large text-2xl"></i>
+            </div>
+            <div class="flex flex-col gap-3 text-center lg:text-right">
+              <h2 class="text-3xl text-black dark:text-white font-bold">
+                دسـته بندی هـای <span class="text-blue-600">محبوب</span>
+              </h2>
+              <p class="text-black dark:text-white font-medium">
+                جدیدترین و بروزترین دسته بندی ها
+              </p>
+            </div>
+          </div>
+
+          <button class="bg-blue-600 text-white py-3 px-6 rounded-2xl">
+            <a href="./shop.html" class="flex items-center gap-2">
+              مشاهده همه
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </a>
+          </button>
+        </div>
+      </section>
     </main>
 
     <!-- Axios -->

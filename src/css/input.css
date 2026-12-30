@@ -3,29 +3,29 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @font-face {
-  font-family: "vazir";
-  src: url("/frontend/public/fonts/Vazir-Bold-FD-WOL.ttf") format("truetype");
+  font-family: "peyda";
+  src: url("/public/fonts/Peyda-Bold.ttf") format("truetype");
   font-style: normal;
   font-weight: bold;
 }
 
 @font-face {
-  font-family: "vazir";
-  src: url("/frontend/public/fonts/Vazir-Light-FD-WOL.ttf") format("truetype");
+  font-family: "peyda";
+  src: url("/public/fonts/peyda-light.ttf") format("truetype");
   font-style: normal;
   font-weight: 300;
 }
 
 @font-face {
-  font-family: "vazir";
-  src: url("/frontend/public/fonts/Vazir-Medium-FD-WOL.ttf") format("truetype");
+  font-family: "peyda";
+  src: url("/public/fonts/Peyda-Medium.ttf") format("truetype");
   font-style: normal;
   font-weight: 500;
 }
 
 @layer base {
   body {
-    font-family: "vazir", sans-serif;
+    font-family: "peyda", sans-serif;
     font-weight: 500;
   }
 }

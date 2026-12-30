@@ -17,6 +17,7 @@
   "dependencies": {
     "@strapi/database": "5.68.0",
     "@strapi/plugin-cloud": "5.68.0",
+    "@strapi/plugin-documentation": "^5.68.0",
     "@strapi/plugin-users-permissions": "5.68.0",
     "@strapi/strapi": "5.68.0",
     "better-sqlite3": "12.11.1",
@@ -25,7 +26,6 @@
     "react-router-dom": "^6.30.3",
     "styled-components": "^6.0.0"
   },
-  "devDependencies": {},
   "engines": {
     "node": ">=22.0.0 <=26.x.x",
     "npm": ">=6.0.0"
