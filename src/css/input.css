@@ -30,6 +30,10 @@
   }
 }
 
+@theme {
+  --breakpoint-ls: 500px;
+}
+
 .slider-navigation {
   position: absolute;
   bottom: 20px;

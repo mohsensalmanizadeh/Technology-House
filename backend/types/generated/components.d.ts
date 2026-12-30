@@ -97,6 +97,10 @@ export interface ProductHomeProductSection extends Struct.ComponentSchema {
   attributes: {
     buttonLink: Schema.Attribute.String;
     displayType: Schema.Attribute.Enumeration<['- carousel', 'grid']>;
+    image: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios',
+      true
+    >;
     products: Schema.Attribute.Relation<'oneToMany', 'api::product.product'>;
     productSource: Schema.Attribute.Enumeration<
       ['manual', 'latest', 'popular', 'bestSelling']

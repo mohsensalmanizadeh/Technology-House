@@ -1,1 +1,1 @@
-import "./header.js";
+import "../component/header.js";

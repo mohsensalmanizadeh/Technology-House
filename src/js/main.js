@@ -1,7 +1,15 @@
 // import header
-import "./header.js";
+import "../component/header.js";
 // swioer Js
 import { initSwiper } from "./swiper.js";
+import { sliderProduct } from "./swiper.js";
+sliderProduct();
+
+// import category items
+import "../component/categoryHome.js";
+
+// section Amazing Offer
+import "../component/SpecialOfferSlider.js";
 
 // get elements
 const sliders = document.getElementById("swiper-sliders");
